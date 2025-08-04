@@ -1,0 +1,190 @@
+:root {
+  --wp--preset--color--primary: #778372 !important;
+  --cover-border-radius: 0px !important;
+  --border-radius: 0px !important;
+}
+
+* {
+  --cover-border-radius: 0px !important;
+  --border-radius: 0px !important;
+}
+
+body {
+  background-color: #f8f6f3 !important;
+}
+
+header {
+  background-color: #f8f6f3 !important;
+}
+
+.wp-block-button__link:hover {
+  background-color: #6b7666 !important;
+  opacity: 1;
+}
+
+/*.bowe-blocks-media-text.alignfull .content-col {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}*/
+
+.bowe-product-showcase {
+  border-radius: 0px !important;
+}
+
+.bowe-product-showcase .variant-images {
+  border-radius: 0px;
+}
+
+.bowe-visualizer {
+  border-radius: 0px !important;
+}
+
+.instagram-feed-images .instagram-feed-image {
+  border-radius: 0px !important;
+}
+
+.bowe-stories-story-media {
+  border-radius: 0px !important;
+}
+
+.bowe-stories-story-media,
+.bowe-stories-story-overlay {
+  border-radius: 0px;
+}
+
+.bowe-stories-story-product .variant-link {
+  background-color: #778372 !important;
+}
+
+#swiper-wrapper-3891e28af67271077
+  > div.swiper-slide.bowe-stories-story.swiper-slide-active
+  > div.bowe-stories-story-product.variant-info
+  > a {
+  background-color: #778372 !important;
+}
+
+body
+  > div.wp-site-blocks
+  > div.entry-content.wp-block-post-content.has-global-padding.is-layout-constrained.wp-block-post-content-is-layout-constrained
+  > div:nth-child(5)
+  > div
+  > div:nth-child(1)
+  > div
+  > div.variant-info
+  > a {
+  background-color: #778372 !important;
+}
+
+.bowe-color-samples .samples {
+  border-radius: 0px !important;
+}
+
+.wp-block-bowe-woocommerce-single-product-v2
+  .wpp__gallery-thumbs
+  .swiper-slide {
+  border-radius: 0px !important;
+}
+
+.wp-block-bowe-woocommerce-single-product-v2
+  .wpp__gallery-thumbs
+  .swiper-slide
+  .media {
+  border-radius: 0px !important;
+}
+
+.minicart-upsell-item img {
+  border-radius: 0px !important;
+}
+
+.bowe-tabs-menu .button {
+  /*border-radius: 0px !important;*/
+  background-color: #f8f6f3 !important;
+  color: #4f453a !important;
+}
+
+.bowe-tabs-menu .button:hover {
+  background-color: #fff !important;
+}
+
+.bowe-tabs-menu .active-tab .button {
+  border: 2px solid #778372 !important;
+}
+
+.bowe-tabs-menu.normal .active-tab .button {
+  outline: #778372 !important;
+}
+
+/*.bowe-tabs-menu.styled .styled-inner {
+  background-color: #ece8e1 !important;
+}*/
+
+.bowe-blocks-timeline:after {
+  background: #778372 !important;
+}
+
+.bowe-blocks-timeline .bowe-blocks-timeline-box .timeline-icon-text:before {
+  background: #77837240 !important;
+}
+
+.bowe-blocks-timeline
+  .bowe-blocks-timeline-box
+  .timeline-icon-text
+  .feature-icon {
+  background-color: #778372 !important;
+}
+
+.post-card {
+  background-color: #ece8e1 !important;
+}
+.complex-menu-wrapper.active {
+  background-color: #f8f6f3 !important;
+}
+
+.complex-menu-wrapper .menu-wrapper ul li a {
+  color: #4f453a !important;
+}
+
+.complex-menu-wrapper .menu-arrow:before {
+  background-color: #4f453a !important;
+}
+
+.bowe-tabs-menu.styled .styled-inner:after {
+  /*background-color: hsla(38, 22%, 91%, 0.3) !important;*/
+  background-color: #d7d1c4 !important;
+}
+
+.bowe-tabs-menu.styled .styled-inner li.active-tab .button {
+  background-color: #ece8e1 !important;
+}
+
+.bowe-tabs-menu.styled .styled-bg {
+  background-color: #ece8e1 !important;
+}
+
+.bowe-tabs-menu .button {
+  border-radius: 24px !important;
+}
+
+.wp-block-bowe-woocommerce-single-product-v2 .wc-form-measurement {
+  background-color: #ece8e1 !important;
+  border-radius: 0px !importantd;
+}
+
+.wp-block-bowe-woocommerce-single-product-v2
+  .wc-form-quantity-wrapper.enhanced {
+  background-color: #ece8e1 !important;
+  border-radius: 0px !important;
+}
+
+.instagram-widget .instagram-load-more__loaded {
+  background-color: #778372 !important;
+}
+
+.instagram-widget .instagram-load-more__button {
+  border-radius: 24px !important;
+}
+
+.edit-account-section {
+  background-color: #ece8e1 !important;
+  border-radius: 0px !important;
+}
